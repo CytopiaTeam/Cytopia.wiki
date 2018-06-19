@@ -58,7 +58,7 @@ Text that should be displayed for this UI element
 3. change terrain edit mode to lower
 4. quit the game
 
-### List of available Layout modes
+### List of available Layout modes (not yet implemented!)
 
 _BottomMenuExpansionGroup_ - Expandable object of the bottom bar
 
