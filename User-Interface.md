@@ -54,6 +54,7 @@ Text that should be displayed for this UI element
 ### List of available Action IDs
 
 -1. Do nothing, allow clicks on the gamefield through this ui element
+
 0. (default) Do nothing, but don't allow clicks on the gamefield through the UI element
 1. toggle visibility of all UI elements with the group ID specified in the "ParentOfGroup" attribute.
 2. change terrain edit mode to raise
