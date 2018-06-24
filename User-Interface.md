@@ -50,6 +50,74 @@ Specific, mandatory elements for following ui elements
 
    Text = std::string
 Text that should be displayed for this UI element
+### List of available UI Elements
+
+#### Button
+A button with an image. 
+
+Example:
+`
+{
+ "ActionID": 1,
+ "GroupID": 0,
+  "Layout": "BottomMenu",
+  "ParentOfGroup": 1,
+  "Position_x": 400,
+  "Position_y": 520,
+  "SpriteID": 0,
+  "TooltipText": "Construction",
+  "Type": "ImageButton"
+}
+`
+
+#### TextButton
+
+A Button with text. A rectangular button shape is drawn for that element automatically.
+
+Example:
+`
+    {
+        "ActionID": 4,
+        "GroupID": 2,
+        "Height": 40,
+        "ParentOfGroup": 0,
+        "Position_x": 300,
+        "Position_y": 300,
+        "Text": "Quit Game",
+        "Type": "TextButton",
+        "Width": 200
+    }
+`
+
+#### Text
+Simple Textfield
+
+#### Frame
+A Frame that can be used as a background for a menu
+
+Example:
+`
+{
+  "GroupID": 2,
+  "Height": 400,
+  "Position_x": 250,
+  "Position_y": 100,
+  "Type": "Frame",
+  "Width": 300
+},
+`
+
+Example:
+`    
+{
+ "GroupID": 0,
+ "Position_x": 20,
+ "Position_y": 20,
+ "Text": "Awesome Text",
+ "Type": "Text"
+}
+`
+
 
 ### List of available Action IDs
 
