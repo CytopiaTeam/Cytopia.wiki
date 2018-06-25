@@ -92,6 +92,15 @@ Example:
 #### Text
 Simple Textfield
 
+`
+    {
+        "GroupID": 0,
+        "Position_x": 20,
+        "Position_y": 20,
+        "Text": "Awesome Text",
+        "Type": "Text"
+    },
+`
 #### Frame
 A Frame that can be used as a background for a menu
 
