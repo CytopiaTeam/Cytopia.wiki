@@ -20,7 +20,7 @@ The group ID this element belongs to. 0 for no-group. Used for toggling visibili
 Position, where the element should be placed
 
     TooltipText = std::string
-<Optional paramter> Not impelmented yet! Tooltip that should be shown when hovering over this ui element.
+<Optional paramter> Tooltip that should be shown when hovering over this ui element.
 
     Layout = std::string
 Not implemented yet! Where the element should be placed. See list below
