@@ -1,9 +1,10 @@
 For the user interface there's a JSON file:
 resources/data/UILayout.json
 
-Each object is a new ui element.
+Each object represents a group of ui elements. A group consists of JSON objects that represent ui elements and can have one group for optional settings, which must be placed at the beginning.
 
 
+## Ui Elements
 #### The attributes:
 
     Type = std::string
@@ -12,9 +13,6 @@ The type of the ui element that should be defined here. See list below.
     ActionID = int
 The action which the button should perform. see list below.
         
-    GroupID = int
-The group ID this element belongs to. 0 for no-group. Used for toggling visibility of groups of ui elements
-    
     Position_x = int
     Position_y = int
 Position, where the element should be placed
@@ -25,8 +23,8 @@ Position, where the element should be placed
     Layout = std::string
 Not implemented yet! Where the element should be placed. See list below
 
-    ParentOfGroup = int
-<Optional paramter> Use together with actionID 1 to toggle the visibility of the group defined here
+    ParentOfGroup = std::string
+<Optional paramter> Use together with actionID 1 to toggle the visibility of the group defined here. Use the name of the JSON Group.
  
 Specific elements for following ui elements
 **ImageButton**
