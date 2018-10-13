@@ -131,6 +131,7 @@ Example:
 -1. Do nothing, allow clicks on the gamefield through this ui element
 
 0. (default) Do nothing, but don't allow clicks on the gamefield through the UI element
+1. Not implemented
 2. change terrain edit mode to raise
 3. change terrain edit mode to lower
 4. quit the game
