@@ -24,7 +24,7 @@ Position, where the element should be placed
 Not implemented yet! Where the element should be placed. See list below
 
     ParentOfGroup = std::string
-<Optional paramter> Use together with actionID 1 to toggle the visibility of the group defined here. Use the name of the JSON Group.
+<Optional paramter> If this attribute is set, the button toggles the visibility of the group defined here. Use the name of the JSON Group.
  
 Specific elements for following ui elements
 **ImageButton**
@@ -131,7 +131,6 @@ Example:
 -1. Do nothing, allow clicks on the gamefield through this ui element
 
 0. (default) Do nothing, but don't allow clicks on the gamefield through the UI element
-1. toggle visibility of all UI elements with the group ID specified in the "ParentOfGroup" attribute.
 2. change terrain edit mode to raise
 3. change terrain edit mode to lower
 4. quit the game
