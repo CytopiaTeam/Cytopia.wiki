@@ -20,6 +20,9 @@ Position, where the element should be placed
     TooltipText = std::string
 <Optional paramter> Tooltip that should be shown when hovering over this ui element.
 
+    ToggleButton = bool
+Make this button a toggle button. Default = false
+
     Layout = std::string
 Not implemented yet! Where the element should be placed. See list below
 
