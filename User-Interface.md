@@ -10,7 +10,7 @@ Each object represents a group of ui elements. A group consists of JSON objects 
     Type = std::string
 The type of the ui element that should be defined here. See list below.
         
-    ActionID = int
+    Action = std::string
 The action which the button should perform. see list below.
         
     Position_x = int
@@ -59,7 +59,7 @@ A button with an image.
 Example:
 `
 {
- "ActionID": 1,
+ "Action": "RaiseTerrain",
  "GroupID": 0,
   "Layout": "BottomMenu",
   "ParentOfGroup": 1,
@@ -78,7 +78,7 @@ A Button with text. A rectangular button shape is drawn for that element automat
 Example:
 `
     {
-        "ActionID": 4,
+        "Action": "QuitGame",
         "GroupID": 2,
         "Height": 40,
         "ParentOfGroup": 0,
@@ -129,15 +129,13 @@ Example:
 `
 
 
-### List of available Action IDs
+### List of available Actions
 
--1. Do nothing, allow clicks on the gamefield through this ui element
-
-0. (default) Do nothing, but don't allow clicks on the gamefield through the UI element
-1. Not implemented
-2. change terrain edit mode to raise
-3. change terrain edit mode to lower
-4. quit the game
+| Action (std::string) | Description                              |
+|----------------------|------------------------------------------|
+| QuitGame             | Quits the Game                           |
+| LowerTerrain         | Toggle Terrain Edit Mode (lower terrain) |
+| RaiseTerrain         | Toggle Terrain Edit Mode (raise terrain) |
 
 ### List of available Layout modes (not yet implemented!)
 
