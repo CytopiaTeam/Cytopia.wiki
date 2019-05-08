@@ -19,6 +19,10 @@ To build the project, create a new build directory, then:
 
     cmake -G "Visual Studio 15 2017 Win64"<PATH_TO_REPOSITORY>
 
+On Linux
+
+    cmake -DCMAKE_BUILD_TYPE=Release -DUSE_PACKAGE_MANAGER=Off ../Cytopia/
+
 This will configure the build.
 If any dependencies are missing, you will receive an error here.
 
