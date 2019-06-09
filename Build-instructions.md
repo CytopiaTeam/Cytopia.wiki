@@ -1,9 +1,3 @@
-Some of our resources are stored in a git submodule.
-We recommend to add the `--recursive` parameter during git clone or init
-
-For already cloned repositories, use to get the submodules.
-`git submodule update --init --recursive`
-
 This project uses [CMake](https://cmake.org) to manage the build.
 Please make sure you have installed at least version 3.9 or later.
 To build the project, create a new build directory, then:
