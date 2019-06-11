@@ -1,3 +1,5 @@
+# Code quality and style
+
 Please use the clang-format (.clang-format file is provided in the root of the repository), if you want to contribute in order to format your code according to our coding guidelines.
 
 If you are on a linux system, you can use:
@@ -5,3 +7,63 @@ If you are on a linux system, you can use:
     find . -regex '.*\.\(hxx\|cxx\)' -not -path '*/ThirdParty/*' -exec clang-format -style=file -i {} \;  
 
 If you use Visual Studio it should use the .clang-format to automatically format the code
+
+# Memory management and smart pointers
+
+You should only use pointers if you fall into at least one of these situations:
+
++ You have an object that is larger than a pointer (assume 4 bytes) and you absolutely need to store it in
+  multiple places.
++ You need to control the construction and destruction of an object
++ You are dealing with a large buffer of data (for example: pixel data, ASCII text)
++ You are using a library API (like SDL2)
+
+If you really do need a pointer, then first consider smart pointers. There are three types of smart pointers:
++ __Unique pointers__ (`std::unique_ptr`): Use them if there should only be one client accessing the object at a time. 
+  The client owns that object. It cannot copy the reference to that object. You can use `std::move` to move ownership of
+  the object.
++ __Shared pointers__ (`std::shared_ptr`): Use them if you need more than one client owning the object at a time.
+  If a `std::shared_ptr` object goes out of scope, its internal "usage counter" is decreased. When that counter
+  reaches 0, memory is deallocated for you.
++ __Weak pointers__ (`std::weak_ptr`): Use them if you want to access an object without owning it. This prevents memory 
+  leaks of shared pointers that are common in Java. The overhead with weak pointers is that you must check before every 
+  access if the pointer is expired.
+
+To create smart pointers, never use a constructor. Smart pointers have constructors which take a pointer to an existing object. The problem is that when you execute this code
+```
+std::shared_ptr<Data> pointer(new Data(10));
+```
+You allocate memory twice: once for Data, and once for the pointer object. If you use `std::make_shared`,
+then you only allocate memory once, and you also can specify a custom allocator instead of `std::allocator`.
+Another possible mistake would be this code
+```
+{
+  Data* myData = new Data(10);
+  std::shared_ptr ptr1(myData);
+  std::shared_ptr ptr2(myData);
+}
+```
+The problem is that `ptr1` and `ptr2` both think they have exclusive ownership of `myData`, so they both delete it
+and this creates a segmentation fault. With `std::make_shared`, this could never happen:
+```
+{
+  std::shared_ptr ptr1 = std::make_shared<Data>(10);
+  std::shared_ptr<Data> ptr2 = ptr1; // Reference count = 2
+} // Data is only deleted once, when the reference count reaches 0
+```
+
+In general, never use the `new` and `delete` keywords. Use STL containers to deal with memory at all times.
+If you need to use APIs which deal with a dynamically-sized buffer, then use `std::vector` like this
+```
+std::vector<char> myBytes(numBytes);
+fillMyBuffer(myBytes.data(), numBytes);
+// Or
+fillMyBuffer(&myBytes[0], numBytes);
+```
+As said earlier, STL containers allow us to specify a custom Allocator which can improve performance with memory pools.
+
+Lastly, it is convenient to add aliases to pointer types. Those aliases should always follow the convention
+that
++ For unique pointers, `using std::unique_ptr<Type> = TypeUPtr;`
++ For shared pointers, `using std::shared_ptr<Type> = TypeSPtr;`
++ For weak pointers, `using std::weak_ptr<Type> = TypeWPtr;`
