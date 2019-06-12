@@ -1,14 +1,30 @@
-# Code quality and style
+# Code Quality and Style
 
 Please use the clang-format (.clang-format file is provided in the root of the repository), if you want to contribute in order to format your code according to our coding guidelines.
 
-If you are on a linux system, you can use:
+If you are on a GNU/Linux system, you can use:
 
     find . -regex '.*\.\(hxx\|cxx\)' -not -path '*/ThirdParty/*' -exec clang-format -style=file -i {} \;  
 
 If you use Visual Studio it should use the .clang-format to automatically format the code
 
-# Memory management and smart pointers
+# Comments and Documentation
+
+Cytopia uses Doxygen for generating and maintaining documentation of the codebase. Please ensure that you make liberal use of Doxygen-compatible "[special comment blocks](http://www.doxygen.nl/manual/docblocks.html)" in the code you write or modify.
+
+At the very least, the following should all be properly commented:
+
+- Classes
+
+- Public Enums
+
+- Public Members
+
+These things should be commented with sufficient information to tell new contributors what the item is used for and how to use it. Notes on things such as design patterns, known weaknesses or invalid inputs, "To Do" notes, and any additional information would be appreciated. Imagine the code is going to be handed off to someone slightly less competent than yourself with no knowledge of the project. 
+
+Currently, significant portions of the codebase are not properly documented, and launching a project to document everything would be laborious. When editing a file in a branch or fork that is not properly commented, please add appropriate comments to the existing code if possible.
+
+# Memory Management and Smart Pointers
 
 You should only use pointers if you fall into at least one of these situations:
 
