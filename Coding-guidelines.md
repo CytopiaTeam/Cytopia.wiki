@@ -4,7 +4,7 @@ Please use the clang-format (.clang-format file is provided in the root of the r
 
 If you are on a GNU/Linux system, you can use:
 
-    find . -regex '.*\.\(hxx\|cxx\)' -not -path '*/ThirdParty/*' -exec clang-format -style=file -i {} \;  
+    find . -regex '.*\.\(hxx\|cxx\)' -not -path '*/external/*' -exec clang-format -style=file -i {} \;  
 
 If you use Visual Studio it should use the .clang-format to automatically format the code
 
