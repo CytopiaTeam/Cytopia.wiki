@@ -1,14 +1,14 @@
 For the user interface there's a JSON file:
-resources/data/UILayout.json
+[data/resources/data/UILayout.json](https://github.com/CytopiaTeam/Cytopia/blob/master/data/resources/data/UILayout.json)
 
-Each object represents a group of ui elements. A group consists of JSON objects that represent ui elements and can have one group for optional settings, which must be placed at the beginning.
+Each object represents a group of UI elements. A group consists of JSON objects that represent UI elements and can have one group for optional settings, which must be placed at the beginning.
 
 
-## Ui Elements
+## UI Elements
 #### The attributes:
 
     Type = std::string
-The type of the ui element that should be defined here. See list below.
+The type of the UI element that should be defined here. See list below.
         
     Action = std::string
 The action which the button should perform. see list below.
@@ -18,7 +18,7 @@ The action which the button should perform. see list below.
 Position, where the element should be placed
 
     TooltipText = std::string
-<Optional paramter> Tooltip that should be shown when hovering over this ui element.
+<Optional paramter> Tooltip that should be shown when hovering over this UI element.
 
     ToggleButton = bool
 Make this button a toggle button. Default = false
@@ -29,7 +29,7 @@ Not implemented yet! Where the element should be placed. See list below
     ParentOfGroup = std::string
 <Optional paramter> If this attribute is set, the button toggles the visibility of the group defined here. Use the name of the JSON Group.
  
-Specific elements for following ui elements
+Specific elements for following UI elements
 **ImageButton**
 
     SpriteID = int
@@ -38,15 +38,15 @@ Sprite ID for the UI Element to draw.
         "Type": "ImageButton"
 
 
-Specific, mandatory elements for following ui elements
+Specific, mandatory elements for following UI elements
 **TextButton**
 
 
     Height = int
     Width = int
-Size of the ui element
+Size of the UI element
 
-Specific, mandatory elements for following ui elements
+Specific, mandatory elements for following UI elements
 **TextButton, Text** 
 
    Text = std::string
