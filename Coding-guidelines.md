@@ -83,3 +83,10 @@ that
 + For unique pointers, `using std::unique_ptr<Type> = TypeUPtr;`
 + For shared pointers, `using std::shared_ptr<Type> = TypeSPtr;`
 + For weak pointers, `using std::weak_ptr<Type> = TypeWPtr;`
+
+# Exceptions
+
+When writing code, you should always think about exceptions.
+Use the `noexcept` specifier to guarantee the method will never throw. You have to prove that it will never throw, otherwise if an exception is thrown, then C++ will call `std::terminate` which will crash the application.
+If you know that the method could throw something, then document it with the [`@throws` Doxygen command](http://www.doxygen.nl/manual/commands.html#cmdthrows). As a reminder, any form of dynamic memory management has the chance to throw `std::bad_alloc`, so in general, constructors are never `noexcept`. If you are unsure if a method throws or not, then use `noexcept`. 
+Finally, if you have to change some code, and remove a `noexcept` qualifier, then you have to verify that no `noexcept` method calls this method. If there are, then you will need to refactor them either by catching the exceptions or removing the `noexcept` specifier. You can see how refactoring can grow exponentially by removing `noexcept`. If it happens to be too much work, then you can keep the old method and mark is as deprecated using the [`@deprecated` Doxygen command](http://www.doxygen.nl/manual/commands.html#cmddeprecated). Then create a new method with a different name, and the refactoring will become technical debt.
