@@ -80,9 +80,9 @@ As said earlier, STL containers allow us to specify a custom Allocator which can
 
 Lastly, it is convenient to add aliases to pointer types. Those aliases should always follow the convention
 that
-+ For unique pointers, `using std::unique_ptr<Type> = TypeUPtr;`
-+ For shared pointers, `using std::shared_ptr<Type> = TypeSPtr;`
-+ For weak pointers, `using std::weak_ptr<Type> = TypeWPtr;`
++ For unique pointers, `using TypeUPtr = std::unique_ptr<Type>;`
++ For shared pointers, `using TypeSPtr = std::shared_ptr<Type>;`
++ For weak pointers, `using TypeWPtr = std::weak_ptr<Type>;`
 
 # Exceptions
 
