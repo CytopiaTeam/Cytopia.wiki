@@ -1,3 +1,3 @@
-Cytopia uses [Transifex](https://www.transifex.com/cytopia/public/) to make translation easier. We have two projects, [Cytopia](https://www.transifex.com/cytopia/cytopia/) and [TileData Editor](https://www.transifex.com/cytopia/tiledata-editor/) (The pictures shown here will be for the Cytopia project, but it is the same for TileData Editor project.)
+Cytopia uses [Transifex](https://www.transifex.com/cytopia/public/) to make translation easier. We have two projects, [Cytopia](https://www.transifex.com/cytopia/cytopia/) and [TileData Editor](https://www.transifex.com/cytopia/tiledata-editor/). To start translating, sign in to Transifex, visit our project, and click the button that says "Join Team."
 
-
+The button will open up a window with a dropdown menu of the available languages in the project for you to select which language you want to translate for. If your language isn't listed, click the button that says "Request language" at the bottom of the project page, and this will add the language to the project once the developers accept the request.
