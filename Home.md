@@ -19,7 +19,7 @@ Want to play Cytopia? We're live on itch.io:
 <https://cytopia.itch.io/cytopia>
 
 #### Supported Platforms
-Linux (clang / g++-5 or higher)
+Linux (clang / g++-7 or higher)
 Windows
 Mac
 
