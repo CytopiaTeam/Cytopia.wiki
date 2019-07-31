@@ -56,6 +56,73 @@ Your new building is now in your local game, though the UI currently makes it ha
 
 ## Step 2 - Using git to get your image into the master branch. 
 
+This project is hosted on github so it uses git for source control. Git is a program that manages changes and versions of source code for the main game. The imagery for the game is also under git control so to get your imagery uploaded you have to play nicely with git. This guide will demonstrate how this is done. 
+
+Firstly, git is a command-line tool that can be a bit overwhelming to use so this guide will be using a graphical git UI called [git-cola](https://git-cola.github.io/). Get it and install it. 
+
+Next, open it up and you'll be presented with a screen that looks like: 
+![](http://tinyimg.io/i/OMMKbLP.png)
+
+Notice that I already have a repo under _select_repository_. You won't have that but if you do already have a clone of the Cytopia repository you can choose to _Select_ _manually_ and select that. If not then we will clone Cytopia source code using git-cola.
+ 
+You will need to get a cloning url from github so open browse to the main [Cytopia github](https://github.com/CytopiaTeam/Cytopia) page and click on the green _clone_ _or_ _download_ button. Then copy the URL provided: 
+![](http://tinyimg.io/i/WnaU4iM.png)
+
+Now go back to git-cola and click on the clone button:
+![](http://tinyimg.io/i/jLhjihl.png)
+
+Paste the URL into the dialogue:
+![](tinyimg.io/i/RTWlfkB.png)
+
+and press OK.
+Now it will download the entire Cytopia source and every change that has ever been made to it (it's not that big but if you live in a country with awful internet it might take a few minutes). Then you'll be presented with a screen like this: 
+![](http://tinyimg.io/i/9PIVr7R.png)
+
+Notice under branches that you have a branch named master. That is your local representation of the master branch (that exists on github.com). It is only local so if you mess with it, it won't actually make changes to the master branch that everyone else is working from. If you right click on it and click pull, that will update it to the latest version from github. 
+
+Now if you want to make changes, you have to make your own branch so that your changes won't interrupt anyone elses. To do this, select _Branches_ from the top-menu and then select _Create_: 
+![](http://tinyimg.io/i/UjTFrqf.png)
+
+You will probably be able to keep reusing this branch so maybe give it a branch name with your name in it so that people know that it's yours: 
+![](http://tinyimg.io/i/qqVZuWQ.png)
+
+Then click _Create_ _Branch_. Now you'll see the name of your branch just above master. Right-click on it and click _checkout_. Now you are working on your new branch (it'll have a star icon when it's checked out): 
+![](http://tinyimg.io/i/nkC7gbC.png)
+
+Now you can add your image into the source. You will do this the same way as it was done in Step 1 except your _Cytopia_directory_ will be the directory that you cloned the source code into, and you'll put the images in _Cytopia_directory_/data/resources/images/... and TileData.json will be in _Cytopia_directory_/data/resources/data/TileDate.json. 
+
+Once you have added your images and put entries in TileData.json then it's time to commit your changes and push them back up to github. First, go back to git-cola and stage your changes. Notice in the status field there are now the names of all the files that you added and changed: 
+![](http://tinyimg.io/i/Uc2LA6q.png)
+
+Right click on the ones that you changed and added and select _Stage_ _Selected_:
+![](http://tinyimg.io/i/ZVHOWG8.png)
+
+Now you want to commit these staged changes. Add a relevant commit name and message, like this: 
+![](http://tinyimg.io/i/OXxdkAo.png)
+
+And click the _commit_ button. Next go to actions and select _push_: 
+![](http://tinyimg.io/i/iBV8ez9.png)
+
+This will bring up a dialogue with a bunch of options. You want the Remote to be origin, the local branch will be the branch you created and the remote branch will be the name of the branch you created (if you've done this before) or just leave it blank if you haven't done this before. Press the push button: 
+![](http://tinyimg.io/i/Yc2LnuE.png)
+
+It'll ask you for credentials for your github account (you do have a github account, right?). If you don't have an account, create one and then you'll need to ask Snails to give you push access to the repositories. If you are one of the regular graphics contributors then I am sure he'll have no issue with this.
+
+Now that your new branch has been uploaded you need to go to the Cytopia github page and create a merge request. On the [Cytopia github](https://github.com/CytopiaTeam/Cytopia) page select branches: 
+![](http://tinyimg.io/i/BM3XzTs.png)
+
+In the list of branches you should see your branch. Click the _New_ _Pull_ _Request_ button (You'll need to be logged in to do this). 
+![](http://tinyimg.io/i/ejEv2aW.png)
+
+Leave an informative message and click _Create_ _Pull_ _Request_: 
+![](http://tinyimg.io/i/t24tHCE.png)
+
+
+
+
+
+
+
 
 
 
