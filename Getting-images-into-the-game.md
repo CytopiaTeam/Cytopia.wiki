@@ -117,6 +117,8 @@ In the list of branches you should see your branch. Click the _New_ _Pull_ _Requ
 Leave an informative message and click _Create_ _Pull_ _Request_: 
 ![](http://tinyimg.io/i/t24tHCE.png)
 
+Now you need to wait for someone to review your request and to merge it into the main branch. This might take awhile but it will be quicker if you go on the discord and inform people that you have left a pull request and need a review, probably in the discussion channel under graphics artists. 
+
 
 
 
