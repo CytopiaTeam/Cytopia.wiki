@@ -2,11 +2,12 @@
 
 Please use the clang-format (.clang-format file is provided in the root of the repository), if you want to contribute in order to format your code according to our coding guidelines.
 
-If you are on a GNU/Linux system, you can use:
-
-    find . -regex '.*\.\(hxx\|cxx\)' -not -path '*/external/*' -exec clang-format -style=file -i {} \;  
+If you are on a GNU/Linux system, you can use the `format-files.sh` shell script found in the tools folder
 
 If you use Visual Studio it should use the .clang-format to automatically format the code
+
+For the JSON files, you should use the Nodejs script found in the tools folder 
+This scipt requires the latest LTS release of Nodejs and can be run with `node format-json.js` 
 
 # Comments and Documentation
 
@@ -20,7 +21,7 @@ At the very least, the following should all be properly commented:
 
 - Public Members
 
-These things should be commented with sufficient information to tell new contributors what the item is used for and how to use it. Notes on things such as design patterns, known weaknesses or invalid inputs, "To Do" notes, and any additional information would be appreciated. Imagine the code is going to be handed off to someone slightly less competent than yourself with no knowledge of the project. 
+These things should be commented with sufficient information to tell new contributors to what the item is used for and how to use it. Notes on things such as design patterns, known weaknesses or invalid inputs, "To Do" notes, and any additional information would be appreciated. Imagine the code is going to be handed off to someone slightly less competent than yourself with no knowledge of the project. 
 
 Currently, significant portions of the codebase are not properly documented, and launching a project to document everything would be laborious. When editing a file in a branch or fork that is not properly commented, please add appropriate comments to the existing code if possible.
 
@@ -36,8 +37,8 @@ You should only use pointers if you fall into at least one of these situations:
 
 If you really do need a pointer, then first consider smart pointers. There are three types of smart pointers:
 + __Unique pointers__ (`std::unique_ptr`): Use them if there should only be one client accessing the object at a time. 
-  The client owns that object. It cannot copy the reference to that object. You can use `std::move` to move ownership of
-  the object.
+  The client owns that object. It cannot copy the reference to that object. You can use `std::move` to move ownership of the
+ object.
 + __Shared pointers__ (`std::shared_ptr`): Use them if you need more than one client owning the object at a time.
   If a `std::shared_ptr` object goes out of scope, its internal "usage counter" is decreased. When that counter
   reaches 0, memory is deallocated for you.
