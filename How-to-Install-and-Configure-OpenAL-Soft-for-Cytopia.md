@@ -42,18 +42,18 @@ https://github.com/kcat/openal-soft
 3. Configure 3D Audio
 * **Configure binaural sound for stereo headphones**
 1. Select Playback tab in OpenAL Soft Configuration window.
-2. In the drop-down box for **Channels**, select Stereo.
-3. In the drop-down box for **Stereo Mode**, select Headphones.
+2. In the drop-down box for **Channels**, select **Stereo**.
+3. In the drop-down box for **Stereo Mode**, select **Headphones**.
 4. Select HRTF tab in OpenAL Soft Configuration window.
 5. In the drop-down box for **Preferred HRTF**, select an one of the options. Try several to see which one you like best.
-6. In the drop-down box for **HRTF Mode**, select Force on. This makes sure that HRTF is used in Cytopia.
+6. In the drop-down box for **HRTF Mode**, select **Force on**. This makes sure that HRTF is used in Cytopia.
  
 * **Configure surround sound for 5.1, 6.1, or 7.1 channel surround sound systems**
 0. Make sure to setup the connection between your surround sound system and computer. 
 1. Select Playback tab in OpenAL Soft Configuration window.
 2. In the drop-down box for **Channels**, select the option that matches the number of channels in your system e.g. 5.1 Surround for 5.1 surround sound system.
-3. In the drop-down box for **Stereo Mode**, select Speakers.
+3. In the drop-down box for **Stereo Mode**, select **Speakers**.
 4. Select HRTF tab in OpenAL Soft Configuration window.
-5. In the drop-down box for **HRTF Mode**, select Force off. This makes sure that only stereo binaural audio is not used for Cytopia instead of surround sound.
+5. In the drop-down box for **HRTF Mode**, select **Force off**. This makes sure that only stereo binaural audio is not used for Cytopia instead of surround sound.
 
 
