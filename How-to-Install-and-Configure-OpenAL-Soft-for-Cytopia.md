@@ -45,7 +45,7 @@ https://github.com/kcat/openal-soft
 2. In the drop-down box for **Channels**, select **Stereo**.
 3. In the drop-down box for **Stereo Mode**, select **Headphones**.
 4. Select HRTF tab in OpenAL Soft Configuration window.
-5. In the drop-down box for **Preferred HRTF**, select an one of the options. Try several to see which one you like best.
+5. In the drop-down box for **Preferred HRTF**, select one of the options. Try several in the game to see which one you like best.
 6. In the drop-down box for **HRTF Mode**, select **Force on**. This makes sure that HRTF is used in Cytopia.
  
 * **Configure surround sound for 5.1, 6.1, or 7.1 channel surround sound systems**
