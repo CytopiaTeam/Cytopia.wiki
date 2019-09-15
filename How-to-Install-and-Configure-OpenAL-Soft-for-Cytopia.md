@@ -61,6 +61,6 @@ https://github.com/kcat/openal-soft
     8. Click on the Apply button.
 
 ### 3. Enable 3D audio in Cytopia
-    1. Open data/resources/settings.json in a text editor.
-    2. Change false in **Audio3DStatus** to **true**.
+1. Open data/resources/settings.json in a text editor.
+2. Change false in **Audio3DStatus** to **true**.
 
