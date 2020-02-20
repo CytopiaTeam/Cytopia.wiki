@@ -14,6 +14,8 @@ If you want to build the TileData editor and you don't have a QT installation, y
 
 *Note:* If you want to change your install directory (per default it's set to ../install) add the definition `-DCMAKE_INSTALL_PREFIX=/foo/bar` to your cmake call.
 
+*Prerequisites:* To build Windows MSI packages, you need to install the WiX toolset. <https://wixtoolset.org/releases/>
+
 **Build Instructions:**
 Once the build is configured, you can then compile it using:
 
