@@ -35,12 +35,11 @@ Create a package (MSI, RPM, DEB, DMG, ZIP)
 
 *Prerequisites:* Download and install following programs:
 * [Brew](https://brew.sh/index_de)
-* CMake (installed with brew)
-* Git (installed with brew)
-* conan (installed with brew)
 
-brew install git
-brew install conan
+To install the prerequisites with brew, run following commands:
+`brew install git`
+`brew install cmake`
+`brew install conan`
 
 **Build Instructions:**
 Once the build is configured, you can then compile it using:
