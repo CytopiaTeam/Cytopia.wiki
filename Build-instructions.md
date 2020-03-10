@@ -36,15 +36,38 @@ Create a package (MSI, RPM, DEB, DMG, ZIP)
 *Prerequisites:* Download and install following programs:
 * [Brew](https://brew.sh/index_de)
 
+Install brew first:
+
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+
 To install the prerequisites with brew, run following commands:
-`brew install git`
-`brew install cmake`
-`brew install conan`
+
+    brew install git
+    brew install cmake
+    brew install conan
 
 **Build Instructions:**
 Once the build is configured, you can then compile it using:
 
+Open a terminal and create a folder for Cytopia:
+
+    mkdir Cytopia
+    mkdir Cytopia
+
+Checkout the git repository
+
+    https://github.com/CytopiaTeam/Cytopia.git
+
+Create a cmake project.
+
+    cd build
+    cmake -DCMAKE_BUILD_TYPE=Release ../Cytopia
+
+Build
+
     cmake --build .
+
+**optional**
 
 To install the project, 
 
