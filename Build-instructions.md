@@ -1,3 +1,5 @@
+# General
+
 This project uses [CMake](https://cmake.org) to manage the build.
 Please make sure you have installed at least version 3.9 or later.
 To build the project, create a new build directory, then:
@@ -15,6 +17,30 @@ If you want to build the TileData editor and you don't have a QT installation, y
 *Note:* If you want to change your install directory (per default it's set to ../install) add the definition `-DCMAKE_INSTALL_PREFIX=/foo/bar` to your cmake call.
 
 *Prerequisites:* To build Windows MSI packages, you need to install the WiX toolset. <https://wixtoolset.org/releases/>
+
+**Build Instructions:**
+Once the build is configured, you can then compile it using:
+
+    cmake --build .
+
+To install the project, 
+
+    cmake --build . --target install
+
+Create a package (MSI, RPM, DEB, DMG, ZIP)
+
+    cmake --build . --target package
+
+# MacOS
+
+*Prerequisites:* Download and install following programs:
+* [Brew](https://brew.sh/index_de)
+* CMake (installed with brew)
+* Git (installed with brew)
+* conan (installed with brew)
+
+brew install git
+brew install conan
 
 **Build Instructions:**
 Once the build is configured, you can then compile it using:
