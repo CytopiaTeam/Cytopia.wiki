@@ -33,8 +33,11 @@ Create a package (MSI, RPM, DEB, DMG, ZIP)
 
 # MacOS
 
-*Prerequisites:* Download and install following programs:
+*Prerequisites:* You need following programs to build Cytopia:
 * [Brew](https://brew.sh/index_de)
+* [CMake](https://cmake.org/)
+* [Conan](https://conan.io/)
+* [Git](https://git-scm.com/)
 
 Install brew first:
 
@@ -67,7 +70,7 @@ Build
 
     cmake --build .
 
-**optional**
+**Optional steps:**
 
 To install the project, 
 
