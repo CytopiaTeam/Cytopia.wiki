@@ -49,8 +49,7 @@ To install the prerequisites with brew, run following commands:
     brew install cmake
     brew install conan
 
-**Build Instructions:**
-Once the build is configured, you can then compile it using:
+### Build Instructions:
 
 Open a terminal and create a folder for Cytopia:
 
