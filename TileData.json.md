@@ -1,5 +1,7 @@
 Properties:
 
+## TileData.json
+
 | Property          | Required | DataType     | Description                                                                                                                                | Default |
 |-------------------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
 |                   |          | DataType     | Description                                                                                                                                | Default |
@@ -26,6 +28,18 @@ Properties:
 |                   |          |              |                                                                                                                                            |         |
 
 
+## Tiles / SlopeTile / ShoreLines json property:
+| Property        | Required | DataType | Description                                                                                                                                           | Default |
+|-----------------|----------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+| "clip\_height": | yes      | Int      | Size of this element or of one tile, if the image contains multiple tiles in a tileset\.                                                              | auto    |
+| "clip\_width":  | yes      | Int      | Size of this element or of one tile, if the image contains multiple tiles in a tileset\.                                                              | auto    |
+| "count":        | no       | Int      | How many frames  / tiles this image contains\. One of the items will be randomly chosen per default, except for certain tiletypes\. See TileType Enum | 1       |
+| "offset":       | no       | Int      | If clip\_rect / clip\_height is used, the offset where the clipping should start                                                                      | 0       |
+| "fileName"      | yes      | String   | The filename of the image / spritesheet\.                                                                                                             |         |
+| "rotations":    | no       | Int      | A number greater than 1 will prevent picking a random tile from the spritesheet if the count is > 1                                                   | 1       |
+
+
+## TileType Enum
 ```cpp
 BETTER_ENUM(TileType, int,
             DEFAULT,    // Default is for buildings and practically everything that'll be placed on the TERRAIN layer
