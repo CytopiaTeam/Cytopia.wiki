@@ -76,3 +76,13 @@ BETTER_ENUM(Style, int,
             US        // This building will only appear in a game with the Style US
 )
 ```
+
+## Zones Enum
+```cpp
+BETTER_ENUM(Zones, int,
+            RESIDENTIAL,
+            INDUSTRIAL, 
+            COMMERCIAL,
+            AGRICULTURAL
+)
+```
