@@ -1,6 +1,5 @@
 Properties:
 
-[String (to enum)](#tiletype-enum)
 ## TileData.json properties
 
 | Property          | Required | DataType     | Description                                                                                                                                | Default |
