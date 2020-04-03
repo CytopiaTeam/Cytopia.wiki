@@ -10,7 +10,8 @@ Properties:
 | "category":       | yes      | String       | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
 | "description":    | yes      | String       | Description of the item that is shown in it's details                                                                                      |         |
 | "tileType":    | yes      | [String (to enum)](#tiletype-enum)      | The tiletype determines the tiles behaviour. [See below for more details](#tiletype-enum)                                                                                      |   DEFAULT      |
-| "isOverPlacable": | no       | Int array    | How many tiles this building uses\.                                                                                                        | 1x1     |
+| "RequiredTiles": | no       | JSON array    | How many tiles this building uses\.                                                                                                        | 1x1     |
+| "isOverPlacable": | no       | Boolean    | Determines if other tiles can be placed over this one tile\.                                                                                                        | no     |
 | "placeOnWater":   | no       | boolean      | Can this building be placed on water only                                                                                                  |  false  |
 | "id":             | yes      | String       | The ID of this item\. Must be unique and can be referenced in the code\.                                                                   |         |
 | "power":          | no       | Int          | Power production of this item\. Negative values means power consumption\.                                                                  | 0       |
