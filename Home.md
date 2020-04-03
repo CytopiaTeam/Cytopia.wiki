@@ -1,41 +1,28 @@
 ![Cytopia Logo](https://raw.githubusercontent.com/JimmySnails/Cytopia/master/data/resources/images/app_icons/logo_big_textured.png)
 
-[![Build Status](https://travis-ci.org/CytopiaTeam/Cytopia.svg?branch=master)](https://travis-ci.org/CytopiaTeam/Cytopia)
-[![Discord](https://img.shields.io/discord/448344322887254018.svg?logo=discord)](https://discord.gg/qwa2H3G)
-
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/beef0c10a29f4133b81e1126a3fcfef4)](https://www.codacy.com/app/CytopiaTeam/Cytopia?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=CytopiaTeam/Cytopia&amp;utm_campaign=Badge_Grade)
-[![Total alerts](https://img.shields.io/lgtm/alerts/g/CytopiaTeam/Cytopia.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/CytopiaTeam/Cytopia/alerts/)
-[![Language grade: C/C++](https://img.shields.io/lgtm/grade/cpp/g/CytopiaTeam/Cytopia.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/CytopiaTeam/Cytopia/context:cpp)
-
 Cytopia is a free, open source retro pixel-art city building game with a big focus on mods. It’s based on a custom isometric rendering engine based on SDL2.
 
-[[User Interface Documentation|User-Interface]]
+To chat with the team, join our [Discord server](https://discord.gg/qwa2H3G) or visit us on #Cytopia on the freenet IRC.
 
-Visit our Projects website at <https://www.cytopia.net>
-Or our community page for Dev Blogs and our forum <https://community.cytopia.net>
-Or follow us on twitter: <https://twitter.com/Cytopia1>
 
-Want to play Cytopia? We're live on itch.io:
-<https://cytopia.itch.io/cytopia>
+Cytopias User Interface is called CyUI and you can find the documentation here: [[User Interface Documentation|User-Interface]]
 
-#### Supported Platforms
-Linux (clang / g++-7 or higher)
-Windows
-Mac
+#### Audio
 
-#### Prerequisites
+Cytopia supports binaural audio, which is really cool!
+To set it up, please follow the [Instructions](How-to-Install-and-Configure-OpenAL-Soft-for-Cytopia)
 
-CMake 3.11 or later
-
-<https://cmake.org/>
-
-Conan
-
-<https://conan.io>
 
 #### Build instructions
 
-See: <https://github.com/CytopiaTeam/Cytopia/wiki/Build-instructions>
+Build instructions are available [here](Build-instructions) or in case you don't want to use conan, click [here](Build-instructions-without-Conan)
+
+
+#### Contributing images to the game
+
+If you are a graphics artist, see [this page](Getting-images-into-the-game) for detailed instructions on how you can add images to the game.
+
+For a detailed description of the json propertiers from TileData.json file [click here](TileData.json)
 
 #### Coding guidelines
 
