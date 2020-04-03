@@ -1,6 +1,6 @@
 Properties:
 
-
+[String (to enum)](#tiletype-enum)
 ## TileData.json properties
 
 | Property          | Required | DataType     | Description                                                                                                                                | Default |
@@ -9,6 +9,7 @@ Properties:
 | "author"          | yes      | String       | The author of this item                                                                                                                    |         |
 | "category":       | yes      | String       | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
 | "description":    | yes      | String       | Description of the item that is shown in it's details                                                                                      |         |
+| "tileType":    | yes      | [String (to enum)](#tiletype-enum)      | The tiletype determines the tiles behaviour. [See below for more details](#tiletype-enum)                                                                                      |   DEFAULT      |
 | "isOverPlacable": | no       | Int array    | How many tiles this building uses\.                                                                                                        | 1x1     |
 | "placeOnWater":   | no       | boolean      | Can this building be placed on water only                                                                                                  |  false  |
 | "id":             | yes      | String       | The ID of this item\. Must be unique and can be referenced in the code\.                                                                   |         |
@@ -23,7 +24,7 @@ Properties:
 | "slopeTiles"      | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Slope Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                    |         |
 | "shoreLine"       | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Shore Tile Spritesheet information array\. This is only applicable for tiles with TileType "terrain" \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)         |         |
 | "biomes"          | no       | String Array | Restrict this building to spawn only in the given biomes\.                                                                                 | ""      |
-| "style"           | no       | String Array | Restrict this building to certain Art Styles\. See enum below                                                                              | all     |
+| "style"           | no       | String Array | Restrict this building to certain Art Styles\. [See enum TileType description below](#tiletype-enum)                                                                              | all     |
 | "wealth"          | yes      | String       | Restrict this building to wealth zones                                                                                                     |         |
 | "zones"           | yes      | String Array | Restrict this building to a zone type\. \(RCI\)                                                                                            |         |
 |                   |          |              |                                                                                                                                            |         |
