@@ -17,6 +17,7 @@ To set it up, please follow the [Instructions](How-to-Install-and-Configure-Open
 
 Build instructions are available [here](Build-instructions) or in case you don't want to use conan, click [here](Build-instructions-without-Conan)
 
+Also, please see our [Doxygen documentation](https://cytopiateam.github.io/Cytopia/)
 
 #### Contributing images to the game
 
