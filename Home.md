@@ -27,3 +27,8 @@ For a detailed description of the json propertiers from TileData.json file [clic
 #### Coding guidelines
 
 See: <https://github.com/CytopiaTeam/Cytopia/wiki/Coding-guidelines>
+
+
+
+***
+Cytopia is licensed under GPLv3 and it's assets under CC-BY-SA
