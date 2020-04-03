@@ -34,20 +34,7 @@ In this image, the last entry in TileData.json is being highlighted. Notice that
 ![](http://tinyimg.io/i/zA8u2Ry.png)
 
 For reference the fields that are required are: 
-- author : this is the authors name
-- category: this is the category and should be Residential, Commercial, Industrial, Farm, Flora, Decoration
-- description: Some description of the building
-- id: Some id (generally the file name without the extension)
-- power: This is 0 because it's not implemented yet
-- price: also 0 because not implemented yet
-- tiles: This is another object that contains further info
-- tiles - clip_height: this is the height of the image in pixels
-- tiles - clip_width: this is the width of the image in pixels (this will be generally be divisible by 16 or 32 in the case of square buildings)
-- tiles - count: this is the number of different frames this building has. It will only be required if your building has different rotations. None square buildings will require a count of 2 or 4 images but square building generally only need one.
-- tiles - fileName: this is the path to the image file that will be displayed for this image relative to the _Cytopia_directory_.
-- title - This is whatever title you want to give this building
-- upkeep cost: 0 because unimplemented
-- water: 0 because unimplemented
+[Click here for a detailed explanation of every field.](TileData.json)
 
 Once you have added an entry to TileData.json, you should start up Cytopia and start a new game. If the new game map loads then everything has gone well. If the game crashes then something is messed up in your new entry. Check that you have the correct filename, that there is a comma between the last entry and the new one and that everything is surrounded by " (except power, price, count, upkeep and water). 
 
