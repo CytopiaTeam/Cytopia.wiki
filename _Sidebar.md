@@ -1,7 +1,7 @@
 [Build Instructions](Build-instructions)
 
-[Engine Design](Engine-Design)
+[How to Install and Configure OpenAL Soft for Cytopia](How-to-Install-and-Configure-OpenAL-Soft-for-Cytopia)
 
-[Gameplay Design](Gameplay-Design)
+[Getting images into the game](Getting-images-into-the-game)
 
-[Modding Design](Modding-Design)
+[Help Translating Cytopia](Language-Translation)
