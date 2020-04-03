@@ -1,7 +1,7 @@
 Properties:
 
-[Property](#tiles--slopetile--shorelines-json-property)
-## TileData.json
+
+## TileData.json properties
 
 | Property          | Required | DataType     | Description                                                                                                                                | Default |
 |-------------------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
@@ -19,7 +19,7 @@ Properties:
 | "upkeep cost"     | no       | Int          | Monthly cost to upkeep this building                                                                                                       | 0       |
 | "water"           | no       | Int          | Water production of this item\. Negative values means power consumption\.                                                                  | 0       |
 | "tag"             | yes      | String Array | Multiple tags for searching this item ingame\. Must be a string array                                                                      |         |
-| "tiles"           | yes      | JSON array   | Tile Spritesheet information array \- see below for the elements                                                                           |         |
+| "tiles"           | yes      | JSON array   | Tile Spritesheet information array \- see [below](#tiles--slopetile--shorelines-json-property)                                                                           |         |
 | "slopeTiles"      | no       | JSON array   | Slope Tile Spritesheet information array \- see below for the elements                                                                     |         |
 | "shoreLine"       | no       | JSON array   | Shore Tile Spritesheet information array\. This is only applicable for tiles with TileType "terrain" \- see below for the elements         |         |
 | "biomes"          | no       | String Array | Restrict this building to spawn only in the given biomes\.                                                                                 | ""      |
