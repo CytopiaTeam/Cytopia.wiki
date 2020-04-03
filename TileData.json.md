@@ -41,6 +41,11 @@ Properties:
 | "fileName"      | yes      | String   | The filename of the image / spritesheet\.                                                                                                             |         |
 | "rotations":    | no       | Int      | A number greater than 1 will prevent picking a random tile from the spritesheet if the count is > 1                                                   | 1       |
 
+## RequiredTiles property
+| Property | Required | DataType | Description                                             | Default |
+|----------|----------|----------|---------------------------------------------------------|---------|
+| width    | no       | Int      | The width of building \(how many nodes it'll occupty\)  | 1       |
+| height   | no       | Int      | The height of building \(how many nodes it'll occupty\) | 1       |
 
 ## TileType Enum
 ```cpp
