@@ -24,9 +24,9 @@ Properties:
 | "slopeTiles"      | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Slope Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                    |         |
 | "shoreLine"       | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Shore Tile Spritesheet information array\. This is only applicable for tiles with TileType "terrain" \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)         |         |
 | "biomes"          | no       | String Array | Restrict this building to spawn only in the given biomes\. Must correspond to a biome defined in **resources/data/TerrainGen.json**                                                                                | ""      |
-| "style"           | no       | [String Array (to enum)](#style-enum) | Restrict this building to certain Art Styles\. [See enum TileType description below](#tiletype-enum)                                                                              | ALL     |
-| "wealth"          | yes      | [String (to enum)](#wealth-enum)       | Restrict this building to wealth zones                                                                                                     |   NONE      |
-| "zones"           | yes      | [String Array (to enum)](#zones-enum) | Restrict this building to a zone type\. \(RCI\)                                                                                            |   NONE      |
+| "style"           | no       | [String Array (to enum)](#style-enum) | Restrict this building to certain Art Styles\. [See enum Style description below](#style-enum)                                                                              | ALL     |
+| "wealth"          | yes      | [String (to enum)](#wealth-enum)       | Restrict this building to a certain wealth level\. [See enum Wealth description below](#wealth-enum) |   NONE      |
+| "zones"           | yes      | [String Array (to enum)](#zones-enum) | Restrict this building to a zone type\. [See enum Zones description below](#zones-enum)                                                                                             |   NONE      |
 |                   |          |              |                                                                                                                                            |         |
 
 
