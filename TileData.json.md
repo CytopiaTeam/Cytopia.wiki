@@ -1,5 +1,6 @@
 Properties:
 
+[Property](#tiles--slopetile--shorelines-json-property)
 ## TileData.json
 
 | Property          | Required | DataType     | Description                                                                                                                                | Default |
