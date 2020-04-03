@@ -1,24 +1,25 @@
 Properties:
 
 
-|              |          |          |                                                                                                                                            |         |
-|--------------|----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| Property     | Required | DataType | Description                                                                                                                                | Default |
-| "author"     | yes      | String   | The author of this item                                                                                                                    |         |
-| "category":  | yes      | String   | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
-| "tileType":  | no       |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
-|              |          |          |                                                                                                                                            |         |
+| Property       | Required | DataType | Description                                                                                                                                | Default |
+|----------------|----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
+|                |          | DataType | Description                                                                                                                                | Default |
+| "author"       | yes      | String   | The author of this item                                                                                                                    |         |
+| "category":    | yes      | String   | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
+| "description": | yes      | String   |                                                                                                                                            | DEFAULT |
+| "description": | yes      | String   |                                                                                                                                            | DEFAULT |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
+|                |          |          |                                                                                                                                            |         |
 
 
 
