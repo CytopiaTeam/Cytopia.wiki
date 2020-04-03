@@ -23,10 +23,10 @@ Properties:
 | "tiles"           | yes      | [JSON Array](#tiles--slopetile--shorelines-json-property) | Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                           |         |
 | "slopeTiles"      | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Slope Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                    |         |
 | "shoreLine"       | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Shore Tile Spritesheet information array\. This is only applicable for tiles with TileType "terrain" \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)         |         |
-| "biomes"          | no       | String Array | Restrict this building to spawn only in the given biomes\.                                                                                 | ""      |
-| "style"           | no       | String Array | Restrict this building to certain Art Styles\. [See enum TileType description below](#tiletype-enum)                                                                              | all     |
-| "wealth"          | yes      | String       | Restrict this building to wealth zones                                                                                                     |         |
-| "zones"           | yes      | String Array | Restrict this building to a zone type\. \(RCI\)                                                                                            |         |
+| "biomes"          | no       | String Array | Restrict this building to spawn only in the given biomes\. Must correspond to a biome defined in **resources/data/TerrainGen.json**                                                                                | ""      |
+| "style"           | no       | [String Array (to enum)](#style-enum) | Restrict this building to certain Art Styles\. [See enum TileType description below](#tiletype-enum)                                                                              | ALL     |
+| "wealth"          | yes      | [String (to enum)](#wealth-enum)       | Restrict this building to wealth zones                                                                                                     |   NONE      |
+| "zones"           | yes      | [String Array (to enum)](#zones-enum) | Restrict this building to a zone type\. \(RCI\)                                                                                            |   NONE      |
 |                   |          |              |                                                                                                                                            |         |
 
 
@@ -61,6 +61,7 @@ BETTER_ENUM(TileType, int,
 ## Wealth Enum
 ```cpp
 BETTER_ENUM(Wealth, int,
+            NONE,   // not applicable
             LOW,    // Low income
             MEDIUM, // Medium income
             HIGH    // High income
@@ -70,6 +71,7 @@ BETTER_ENUM(Wealth, int,
 ## Style Enum
 ```cpp
 BETTER_ENUM(Style, int,
+            NONE, // not applicable
             ALL,      // Default, place the Building in all Styles
             ASIAN,    // This building will only appear in a game with the Style Asian
             EUROPEAN, // This building will only appear in a game with the Style European
@@ -80,6 +82,7 @@ BETTER_ENUM(Style, int,
 ## Zones Enum
 ```cpp
 BETTER_ENUM(Zones, int,
+            NONE, // not applicable
             RESIDENTIAL,
             INDUSTRIAL, 
             COMMERCIAL,
