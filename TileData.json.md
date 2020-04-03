@@ -5,7 +5,6 @@ Properties:
 | Property          | Required | DataType                                                             | Description                                                                                                                                                                                              | Default |
 |-------------------|----------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 |                   |          | DataType                                                             | Description                                                                                                                                                                                              | Default |
-
 | "author"          | yes      | String                                                               | The author of this item                                                                                                                                                                                  |         |
 | "category":       | yes      | String                                                               | The  category this item resides in\\\. Categories are used for the building menu in\\\-game and for sorting the items in the editors tree view                                                           |         |
 | "description":    | yes      | String                                                               | Description of the item that is shown in it's details                                                                                                                                                    |         |
@@ -31,7 +30,6 @@ Properties:
 | "crimeLevel"      | no       | Int                                                                  | Crime rate this building produces or prevents \(police station\)                                                                                                                                         | 0       |
 | "pollutionLevel"  | no       | Int                                                                  | Pollution rate this building produces or prevents \(police station\)                                                                                                                                     | 0       |
 | "fireHazardLevel" | no       | Int                                                                  | Fire hazard rate this building produces or prevents \(police station\)                                                                                                                                   | 0       |
-
 
 
 ## Tiles / SlopeTile / ShoreLines json property:
