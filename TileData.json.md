@@ -1,4 +1,6 @@
 Properties:
+
+
 | Property       | Required | DataType     | Description                                                                                                                                | Default |
 |----------------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
 |                |          | DataType     | Description                                                                                                                                | Default |
@@ -16,11 +18,10 @@ Properties:
 | "tiles"        | yes      | JSON array   | Tile Spritesheet information array \- see below for the elements                                                                           |         |
 | "slopeTiles"   | no       | JSON array   | Slope Tile Spritesheet information array \- see below for the elements                                                                     |         |
 | "shoreLine"    | no       | JSON array   | Shore Tile Spritesheet information array\. This is only applicable for tiles with TileType "terrain" \- see below for the elements         |         |
-| "biome"        | no       | String Array | Restrict this building to spawn only in the given biomes\.                                                                                 |         |
-|                |          |              |                                                                                                                                            |         |
-|                |          |              |                                                                                                                                            |         |
-|                |          |              |                                                                                                                                            |         |
-
+| "biomes"       | no       | String Array | Restrict this building to spawn only in the given biomes\.                                                                                 | ""      |
+| "style"        | no       | String Array | Restrict this building to certain Art Styles\. See enum below                                                                              | all     |
+| "wealth"       | yes      | String       | Restrict this building to wealth zones                                                                                                     |         |
+| "zones"        | yes      | String Array | Restrict this building to a zone type\. \(RCI\)                                                                                            |         |
 
 
 ```cpp
