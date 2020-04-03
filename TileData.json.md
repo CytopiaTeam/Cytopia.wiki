@@ -58,3 +58,21 @@ BETTER_ENUM(TileType, int,
             UNDERGROUND // same as AUTOTILE, but for the BLUEPRINT layer
 )
 ```
+## Wealth Enum
+```cpp
+BETTER_ENUM(Wealth, int,
+            LOW,    // Low income
+            MEDIUM, // Medium income
+            HIGH    // High income
+)
+```
+
+## Style Enum
+```cpp
+BETTER_ENUM(Style, int,
+            ALL,      // Default, place the Building in all Styles
+            ASIAN,    // This building will only appear in a game with the Style Asian
+            EUROPEAN, // This building will only appear in a game with the Style European
+            US        // This building will only appear in a game with the Style US
+)
+```
