@@ -1,26 +1,24 @@
 Properties:
 
-
-| Property       | Required | DataType | Description                                                                                                                                | Default |
-|----------------|----------|----------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
-|                |          | DataType | Description                                                                                                                                | Default |
-| "author"       | yes      | String   | The author of this item                                                                                                                    |         |
-| "category":    | yes      | String   | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
-| "description": | yes      | String   |                                                                                                                                            | DEFAULT |
-| "description": | yes      | String   |                                                                                                                                            | DEFAULT |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-|                |          |          |                                                                                                                                            |         |
-
+| Property       | Required | DataType     | Description                                                                                                                                | Default |
+|----------------|----------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------|
+|                |          | DataType     | Description                                                                                                                                | Default |
+| "author"       | yes      | String       | The author of this item                                                                                                                    |         |
+| "category":    | yes      | String       | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
+| "description": | yes      | String       | Description of the item that is shown in it's details                                                                                      |         |
+| "description": | yes      | String       | Description of the item that is shown in it's details                                                                                      |         |
+| "id":          | yes      | String       | The ID of this item\. Must be unique and can be referenced in the code\.                                                                   |         |
+| "power":       | no       | Int          | Power production of this item\. Negative values means power consumption\.                                                                  | 0       |
+| "price":       | no       | Int          | How much it costs to place this building                                                                                                   | 0       |
+| "title":       | yes      | String       | The items title\. It's shown ingame and in the editors tree\-view                                                                          |         |
+| "upkeep cost"  | no       | Int          | Monthly cost to upkeep this building                                                                                                       | 0       |
+| "water"        | no       | Int          | Water production of this item\. Negative values means power consumption\.                                                                  | 0       |
+| "tag"          | yes      | String Array |                                                                                                                                            |         |
+|                |          |              |                                                                                                                                            |         |
+|                |          |              |                                                                                                                                            |         |
+|                |          |              |                                                                                                                                            |         |
+|                |          |              |                                                                                                                                            |         |
+|                |          |              |                                                                                                                                            |         |
 
 
 
