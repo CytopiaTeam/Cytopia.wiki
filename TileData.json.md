@@ -20,7 +20,7 @@ Properties:
 | "title":          | yes      | String       | The items title\. It's shown ingame and in the editors tree\-view                                                                          |         |
 | "upkeep cost"     | no       | Int          | Monthly cost to upkeep this building                                                                                                       | 0       |
 | "water"           | no       | Int          | Water production of this item\. Negative values means power consumption\.                                                                  | 0       |
-| "groundTileDecoration"           | no       | String | tileID of the item that should be drawn on ground below sprite instead of terrain (grass, concrete, ...). Must be a tileID with tileType GroundDecoration\.                                                                  | 0       |
+| "groundTileDecoration"           | no       | String | tileID of the item that should be drawn on ground below sprite instead of terrain (grass, concrete, ...). Must be a tileID with tileType GroundDecoration\.                                                                  |        |
 | "tag"             | yes      | String Array | Multiple tags for searching this item ingame\. Must be a string array                                                                      |         |
 | "tiles"           | yes      | [JSON Array](#tiles--slopetile--shorelines-json-property) | Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                           |         |
 | "slopeTiles"      | no       | [JSON Array](#tiles--slopetile--shorelines-json-property) | Slope Tile Spritesheet information array \- [see below for detailed description](#tiles--slopetile--shorelines-json-property)                                                                    |         |
@@ -54,14 +54,14 @@ Properties:
 ## TileType Enum
 ```cpp
 BETTER_ENUM(TileType, int,
-            DEFAULT,    // Default is for buildings and practically everything that'll be placed on the TERRAIN layer
-            TERRAIN,    // Terrain itself
-            WATER,      // Water terrain
-            BLUEPRINT,  // Same as terrain, but gets placed on the BLUEPRINT layer
-            AUTOTILE,   // Autotiling to itself, like roads, power lines, etc
-            ZONE,       // Zones (rectangular placement)
-            GROUNDDECORATION,       // Draw this Tile on GROUNDDECORATION layer. Buildings can be placed over it
-            UNDERGROUND // same as AUTOTILE, but for the BLUEPRINT layer
+            DEFAULT,          // Default is for buildings and practically everything that'll be placed on the TERRAIN layer
+            TERRAIN,          // Terrain itself
+            WATER,            // Water terrain
+            BLUEPRINT,        // Same as terrain, but gets placed on the BLUEPRINT layer
+            AUTOTILE,         // Autotiling to itself, like roads, power lines, etc
+            ZONE,             // Zones (rectangular placement)
+            GROUNDDECORATION, // Draw this Tile on GROUNDDECORATION layer. Buildings can be placed over it
+            UNDERGROUND       // same as AUTOTILE, but for the BLUEPRINT layer
 )
 ```
 ## Wealth Enum
