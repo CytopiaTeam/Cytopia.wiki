@@ -46,8 +46,8 @@ Properties:
 ## RequiredTiles property
 | Property | Required | DataType | Description                                             | Default |
 |----------|----------|----------|---------------------------------------------------------|---------|
-| width    | no       | Int      | The width of building \(how many nodes it'll occupty\)  | 1       |
-| height   | no       | Int      | The height of building \(how many nodes it'll occupty\) | 1       |
+| width    | no       | Int      | The width of building \(how many tiles it'll occupty\)  | 1       |
+| height   | no       | Int      | The height of building \(how many tiles it'll occupty\) | 1       |
 
 ## TileType Enum
 ```cpp
