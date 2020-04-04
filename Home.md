@@ -32,4 +32,4 @@ See: <https://github.com/CytopiaTeam/Cytopia/wiki/Coding-guidelines>
 
 
 ***
-Cytopia is licensed under GPLv3 and it's assets under CC-BY-SA
+Cytopia is licensed under GPLv3 and it's assets under CC-BY-SA 4.0
