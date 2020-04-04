@@ -14,7 +14,7 @@ Properties:
 | "placeOnWater":   | no       | boolean      | Can this building be placed on water only                                                                                                  |  false  |
 | "id":             | yes      | String       | The ID of this item\. Must be unique and can be referenced in the code\.                                                                   |         |
 | "power":          | no       | Int          | Power production of this item\. Negative values means power consumption\.                                                                  | 0       |
-| "residents"       | no       | Int          | How many residents / workers this building can hold                                                                                        | 0       |
+| "inhabitants"       | no       | Int          | How many residents / workers this building can hold. Also how much jobs it provides                                                                                       | 0       |
 | "price":          | no       | Int          | How much it costs to place this building                                                                                                   | 0       |
 | "title":          | yes      | String       | The items title\. It's shown ingame and in the editors tree\-view                                                                          |         |
 | "upkeep cost"     | no       | Int          | Monthly cost to upkeep this building                                                                                                       | 0       |
@@ -30,6 +30,7 @@ Properties:
 | "crimeLevel"      | no       | Int                                                                  | Crime rate this building produces or prevents \(police station\)                                                                                                                                         | 0       |
 | "pollutionLevel"  | no       | Int                                                                  | Pollution rate this building produces or prevents \(police station\)                                                                                                                                     | 0       |
 | "fireHazardLevel" | no       | Int                                                                  | Fire hazard rate this building produces or prevents \(police station\)                                                                                                                                   | 0       |
+| "educationLevel" | no       | Int                                                                  | How much education this building provides (educational building) / requires (job)                                                                                                                                    | 0       |
 
 
 ## Tiles / SlopeTile / ShoreLines json property:
