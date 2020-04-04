@@ -7,6 +7,7 @@ Properties:
 |                   |          | DataType     | Description                                                                                                                                | Default |
 | "author"          | yes      | String       | The author of this item                                                                                                                    |         |
 | "category":       | yes      | String       | The  category this item resides in\. Categories are used for the building menu in\-game and for sorting the items in the editors tree view |         |
+| "subCategory":       | yes      | String       | subcategories are used for the building menu in-game and for sorting the items in the editors tree view |         |
 | "description":    | yes      | String       | Description of the item that is shown in it's details                                                                                      |         |
 | "tileType":    | yes      | [String (to enum)](#tiletype-enum)      | The tiletype determines the tiles behaviour. [See below for more details](#tiletype-enum)                                                                                      |   DEFAULT      |
 | "RequiredTiles": | no       | [Json Array](#requiredtiles-property)    | How many tiles this building uses\. - [See documentation below](#requiredtiles-property)                                                                                                       | 1x1     |
