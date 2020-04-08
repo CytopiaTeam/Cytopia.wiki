@@ -13,12 +13,17 @@ Hold down CTRL key to place straight road corners instead of diagonal ones
 ### Tile Placement Mode
 
 There are 3 TileSelection Modes:
+
 **Single**
-This is the most used placement mode. Only one tile can be placed at a time
+This is the most used placement mode. Only one tile is selected at a time
+
+**Rectangular**
+This is selects all tiles in a rectangular shape between the start and end point
 
 **Line**
 A line from the start tile to the end tile is drawn. It is also possible, to draw only line in each direction by holding down the SHIFT key. 
 When the SHIFT is held down, the first tile that's placed determines the direction in which the line will be placed. Try going back to the origin tile with your mouse and move it in another direction!
+
 
 When placing tiles, the appropriate mode is chosen automatically. This is determined by the [TileType Enum](TileData.json#tiletype-enum) or by the selected tool.
 
@@ -34,7 +39,7 @@ TileTypes and their corresponding placement mode:
 |                | GROUNDDECORATION |
 
 
-
+For tools, the rectangular selection mode is chosen for the demolish tool and for the water tool.
 
 ### Demolish
 
