@@ -7,3 +7,5 @@
 [Getting images into the game](Getting-images-into-the-game)
 
 [Help Translating Cytopia](Language-Translation)
+
+[Game Details](Game-details)
