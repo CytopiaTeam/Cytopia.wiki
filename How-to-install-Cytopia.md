@@ -17,15 +17,18 @@ this guide may not work)
 ![Screenshot2](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%207.png)
 
 4. Click the Cog icon next to the Launch Button
+
 ![Screenshot8](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%208.png)
 
 5. Click manage
+
 ![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%206.png)
 
 6. Click Show in finder
 ![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%205.png)
 
-7. Right click on the cytopia icon and choose “Show Package Contents”
+7. Right click on the cytopia icon and choose "Show Package Contents"
+
 ![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%204.png)
 
 8. Copy the contents of the Mac OS Folder (cytopia exec and resources folder)
