@@ -5,19 +5,23 @@
 **https://itch.io/ and install the desktop app**
 
 1. In Itch go to explore and enter https://cytopia.itch.io/cytopia in the url bar
-![screenshot1](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%207.png)
+![screenshot1](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%201.png)
 
 Click install at the bottom
 
 2. Leave the Install location as it is pre populated (by all means move it but be aware
 this guide may not work)
+
 3. Press install 
 
-![Screenshot2](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%206.png)
+![Screenshot2](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%207.png)
 
 4. Click the Cog icon next to the Launch Button
+![Screenshot8](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%208.png)
+
 5. Click manage
 ![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%206.png)
+
 6. Click Show in finder
 ![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/install/macOS/Screenshot%205.png)
 
