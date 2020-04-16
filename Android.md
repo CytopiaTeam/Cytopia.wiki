@@ -17,11 +17,31 @@ or create the Folder **SDL** in **app\jni\SDL** and copy the content of the sour
 
 **Note:** The way, the android projects makefiles are organized, it's important that the folder is called **SDL** and not otherwise
 
+### CMake vs MakeFiles
+
+It's possible to use either Makefiles or CMakeFiles.
+
+For Cytopia, you can delete the Makefiles and adjust the CMakeFiles accordingly.
+
+### Other SDL libraries:
+
+Download the source code for the other SDL libraries and extract them to **app\jni**
+Rename each folder and remove the version string from foldername. Like **SDL2_ttf-2.0.15** to **SDL2_ttf**
+
+Open **app\jni\src\CMakeLists.txt** and uncomment following lines as shown here:
+
+```cmake
+# Compilation of companion libraries
+add_subdirectory(SDL_image)
+add_subdirectory(SDL_mixer)
+add_subdirectory(SDL_ttf)
+```
+
 ## Source Code
 Again, create a symlink or create a folder for the source code in **app\jni\src\Cytopia** and copy the source code here
 
-Open app\jni\src\Android.mk and add your source files here:
-LOCAL_SRC_FILES := YourSourceHere.c
+Open **app\jni\src\CMakeLists.txt** and add your source files here:
+target_sources(main PRIVATE YourSourceHere.c)
 
 
 ## Assets
