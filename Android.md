@@ -14,6 +14,7 @@ Copy the folder **android_project** to a seperate location. like D:\android\andr
 
 Either create a Symlink from your SDL_Source code dir to **app\jni\SDL**
 or create the Folder **SDL** in **app\jni\SDL** and copy the content of the source code into it. (we can omit several folders...)
+**Note:** The way, the android projects makefiles are organized, it's important that the folder is called **SDL** and not otherwise
 
 ## Source Code
 Again, create a symlink or create a folder for the source code in **app\jni\src\Cytopia** and copy the source code here
