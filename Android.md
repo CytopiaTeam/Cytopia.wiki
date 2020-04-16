@@ -17,9 +17,20 @@ or create the Folder **SDL** in **app\jni\SDL** and copy the content of the sour
 
 **Note:** The way, the android projects makefiles are organized, it's important that the folder is called **SDL** and not otherwise
 
+Since Cytopia uses STL, open **app\jniApplication.mk** and uncomment as shown:
+```cmake
+
+# Uncomment this if you're using STL in your project
+# You can find more information here:
+# https://developer.android.com/ndk/guides/cpp-support
+APP_STL := c++_shared
+```
+
 ### CMake vs MakeFiles
 
-It's possible to use either Makefiles or CMakeFiles.
+It's possible to use either Makefiles or CMakeFiles. 
+
+**NOTE:** But do NOT delete **app\jniApplication.mk** !
 
 For Cytopia, you can delete the Makefiles and adjust the CMakeFiles accordingly.
 
