@@ -1,6 +1,9 @@
 # Android Build Instructions
 
+## Installing Android Studio
 
+After installing, open up SDK manager and install the following:
+![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/Unbenannt.PNG)
 
 ## Preparing the Android Project
 
@@ -27,3 +30,5 @@ This folder is for all the assets that'll be used by the game. Copy the content 
 ## Loading the Project
 
 In Android Studio, click on "import project (gradle, eclipse, ...)" and choose your project (e.g. D:\android\android_project)
+
+Click on build
