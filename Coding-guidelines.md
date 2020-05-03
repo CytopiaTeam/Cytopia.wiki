@@ -91,3 +91,29 @@ When writing code, you should always think about exceptions.
 Use the `noexcept` specifier to guarantee the method will never throw. You have to prove that it will never throw, otherwise if an exception is thrown, then C++ will call `std::terminate` which will crash the application.
 If you know that the method could throw something, then document it with the [`@throws` Doxygen command](http://www.doxygen.nl/manual/commands.html#cmdthrows). As a reminder, any form of dynamic memory management has the chance to throw `std::bad_alloc`, so in general, constructors are never `noexcept`. If you are unsure if a method throws or not, then use `noexcept`. 
 Finally, if you have to change some code, and remove a `noexcept` qualifier, then you have to verify that no `noexcept` method calls this method. If there are, then you will need to refactor them either by catching the exceptions or removing the `noexcept` specifier. You can see how refactoring can grow exponentially by removing `noexcept`. If it happens to be too much work, then you can keep the old method and mark is as deprecated using the [`@deprecated` Doxygen command](http://www.doxygen.nl/manual/commands.html#cmddeprecated). Then create a new method with a different name, and the refactoring will become technical debt.
+
+# Assertions
+Assertions are useful to verify assumptions on which the rest of code (algorithm) depends on. Tested expression must be evaluated to true to pass assertion.
+
+## Static assertion
+This type of assertions are compile time checks and will make compilation error if assumption does not hold on to the promise.
+It is preferred type of assertion, because will detect issue early in compile time and imposes no overhead at all.
+
+`static_assert(bool_constexpr, msg);`
++ __bool_constexpr__ constant expression which returns bool
++ __msg__ optional message
+
+## Run-time assertion
+This assertion will be checked during run-time and impose overhead when it is present, but in release version it is compiled out.
+
+`assert(condition)`
++ __condition__ expresion which returns bool
+
+In case that more code is needed than simple expression to do assert testing, whole test block can be enveloped with __DEBUG__ macro, and will be compiled out in release version.
+
+```cpp
+#ifdef DEBUG
+    testcode;
+    assert(condition);
+#endif // DEBUG
+```
