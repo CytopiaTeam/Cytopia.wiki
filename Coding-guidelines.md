@@ -109,11 +109,11 @@ This assertion will be checked during run-time and impose overhead when it is pr
 `assert(condition)`
 + __condition__ expresion which returns bool
 
-In case that more code is needed than the simple expression to do assert testing, whole test block can be enveloped with __DEBUG__ macro and will be compiled out in release version.
+In case that more code is needed than the simple expression to do assert testing, whole test block can be enveloped with __NDEBUG__ macro and will be compiled out in release version.
 
 ```cpp
-#ifdef DEBUG
+#ifdef NDEBUG
     testcode;
     assert(condition);
-#endif // DEBUG
+#endif // NDEBUG
 ```
