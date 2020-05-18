@@ -1,65 +1,44 @@
 # Android Build Instructions
 
-## Installing Android Studio
+## Preparing your buildenvironment on Linux
 
-After installing, open up SDK manager and install the following:
-![](https://github.com/CytopiaTeam/Cytopia/blob/master/data/images/wiki/Unbenannt.PNG)
+**Download Android Build tools:**
 
-## Preparing the Android Project
-
-Download the SDL source code (2.0.12)
-Extract it.
-
-Copy the folder **android_project** to a seperate location. like D:\android\android_project.
-
-Either create a Symlink from your SDL_Source code dir to **app\jni\SDL**
-or create the Folder **SDL** in **app\jni\SDL** and copy the content of the source code into it. (we can omit several folders...)
-
-**Note:** The way, the android projects makefiles are organized, it's important that the folder is called **SDL** and not otherwise
-
-Since Cytopia uses STL, open **app\jni\Application.mk** and uncomment as shown:
-```cmake
-
-# Uncomment this if you're using STL in your project
-# You can find more information here:
-# https://developer.android.com/ndk/guides/cpp-support
-APP_STL := c++_shared
+Besides the android sdk / ndk 
+```sh
+wget https://dl.google.com/android/d/commandlinetools-linux-6200805_latest.zip
+wget https://dl.google.com/android/repository/android-ndk-r21b-linux-x86_64.zip
 ```
 
-### CMake vs MakeFiles
+go to your android sdk folder and enter the dir: `android-sdk-linux/tools/bin`
 
-It's possible to use either Makefiles or CMakeFiles. 
-
-For Cytopia, you can delete the **app\jni\src\Android.mk** and adjust the CMakeFiles accordingly, but leave the other makefiles as is.
-
-### Other SDL libraries:
-
-Download the source code for the other SDL libraries and extract them to **app\jni**
-Rename each folder and remove the version string from foldername. Like **SDL2_ttf-2.0.15** to **SDL2_ttf**
-
-Open **app\jni\src\CMakeLists.txt** and uncomment following lines as shown here:
-
-```cmake
-# Compilation of companion libraries
-add_subdirectory(SDL_image)
-add_subdirectory(SDL_mixer)
-add_subdirectory(SDL_ttf)
+```
+./sdkmanager --install "cmake;3.10.2.4988404"
+./sdkmanager --install "build-tools;26.0.0"
+./sdkmanager --install "platforms;android-26"
+yes | ./sdkmanager --licenses
 ```
 
-## Source Code
-Again, create a symlink or create a folder for the source code in **app\jni\src\Cytopia** and copy the source code here
+In case the sdkmanager is giving you troubles, add the parameter `--sdk_root=${ANDROID_HOME}` to each call
 
-Open **app\jni\src\CMakeLists.txt** and add your source files here:
-target_sources(main PRIVATE YourSourceHere.c)
+**Download Cytopia dependencies**
+```sh
+./get_dependencies.sh
+```
 
 
-## Assets
-Create a folder **assets** in **app\src\main\**
+**Set env variables**
+```
+export ANDROID_NDK_HOME=/path/to/android-ndk-r21
+export ANDROID_HOME=/path/to/android-sdk-linux/
 
-This folder is for all the assets that'll be used by the game. Copy the content of data/resources to **app\src\main\assets\resources\**
+```
+## Building Cytopia
 
-## Loading the Project
+To build cytopia, simply run the gradlew script.
 
-In Android Studio, click on "import project (gradle, eclipse, ...)" and choose your project (e.g. D:\android\android_project)
+```
+cd platforms/android
+./gradlew assemble
+```
 
-Click on build
