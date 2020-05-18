@@ -42,3 +42,10 @@ cd platforms/android
 ./gradlew assemble
 ```
 
+The resulting apk can be found at:
+
+Release:
+`platforms/android/android-sdk-linux/tools/bin/release/Cytopia-release-unsigned.apk`
+
+Debug:
+`platforms/android/android-sdk-linux/tools/bin/debug/Cytopia-debug.apk`
