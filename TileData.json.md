@@ -44,7 +44,7 @@ Properties:
 | "count":        | no       | Int      | How many frames  / tiles this image contains\. One of the items will be randomly chosen per default, except for certain tiletypes\. See TileType Enum | 1       |
 | "offset":       | no       | Int      | If clip\_rect / clip\_height is used, the offset where the clipping should start                                                                      | 0       |
 | "fileName"      | yes      | String   | The filename of the image / spritesheet\.                                                                                                             |         |
-| "rotations":    | no       | Int      | A number greater than 1 will prevent picking a random tile from the spritesheet if the count is > 1                                                   | 1       |
+| "pickRandomTile":    | no       | Int      |  determines if a random tile of the tileset should be used, if set to true. Should be set to false for tiles with a predetermined order, like road\.                                              | true       |
 
 ## RequiredTiles property
 | Property | Required | DataType | Description                                             | Default |
