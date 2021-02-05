@@ -41,10 +41,10 @@ Properties:
 |-----------------|----------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | "clip\_height": | yes      | Int      | Size of this element or of one tile, if the image contains multiple tiles in a tileset\.                                                              | auto    |
 | "clip\_width":  | yes      | Int      | Size of this element or of one tile, if the image contains multiple tiles in a tileset\.                                                              | auto    |
-| "count":        | no       | Int      | How many frames  / tiles this image contains\. One of the items will be randomly chosen per default, except for certain tiletypes\. See TileType Enum | 1       |
-| "offset":       | no       | Int      | If clip\_rect / clip\_height is used, the offset where the clipping should start                                                                      | 0       |
+| "count":        | no       | Int      | How many frames  / tiles this image contains\. One of the items will be randomly chosen if pickRandomTile is set to true. | 1       |
+| "offset":       | no       | Int      | If clip\_rect / (width and height) is used, the offset in the spritesheet where the clipping should start                                                                      | 0       |
 | "fileName"      | yes      | String   | The filename of the image / spritesheet\.                                                                                                             |         |
-| "pickRandomTile":    | no       | Int      |  determines if a random tile of the tileset should be used, if set to true. Should be set to false for tiles with a predetermined order, like road\.                                              | true       |
+| "pickRandomTile":    | no       | Int      |  Whether or not a random tile of the tileset should be used, if set to true. Should be set to false for tiles with a predetermined order, like road\.                                              | true       |
 
 ## RequiredTiles property
 | Property | Required | DataType | Description                                             | Default |
