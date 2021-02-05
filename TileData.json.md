@@ -12,7 +12,8 @@ Properties:
 | "tileType":    | yes      | [String (to enum)](#tiletype-enum)      | The tiletype determines the tiles behaviour. [See below for more details](#tiletype-enum)                                                                                      |   DEFAULT      |
 | "RequiredTiles": | no       | [Json Array](#requiredtiles-property)    | How many tiles this building uses\. - [See documentation below](#requiredtiles-property)                                                                                                       | 1x1     |
 | "isOverPlacable": | no       | Boolean    | Determines if other tiles can be placed over this one tile\.                                                                                                        | no     |
-| "placeOnWater":   | no       | boolean      | Can this building be placed on water only                                                                                                  |  false  |
+| "placeOnWater":   | no       | boolean      | Whether or not this building be placed on water.                                                                                                  |  true |
+| "placeOnGround":   | no       | boolean      | Whether or not this building be placed on ground.                                                                                                  |  false  |
 | "id":             | yes      | String       | The ID of this item\. Must be unique and can be referenced in the code\.                                                                   |         |
 | "power":          | no       | Int          | Power production of this item\. Negative values means power consumption\.                                                                  | 0       |
 | "inhabitants"       | no       | Int          | How many residents / workers this building can hold. Also how much jobs it provides                                                                                       | 0       |
@@ -49,8 +50,8 @@ Properties:
 ## RequiredTiles property
 | Property | Required | DataType | Description                                             | Default |
 |----------|----------|----------|---------------------------------------------------------|---------|
-| width    | no       | Int      | The width of building \(how many tiles it'll occupty\)  | 1       |
-| height   | no       | Int      | The height of building \(how many tiles it'll occupty\) | 1       |
+| width    | no       | Int      | The width of building \(how many tiles it'll occupy\)  | 1       |
+| height   | no       | Int      | The height of building \(how many tiles it'll occupy\) | 1       |
 
 ## TileType Enum
 ```cpp
