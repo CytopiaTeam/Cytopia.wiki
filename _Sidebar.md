@@ -1,6 +1,6 @@
 [Build Instructions](Build-instructions)
 
-[Doxygen Documentation](https://cytopiateam.github.io/Cytopia/)
+[Doxygen Documentation](https://cytopia-docs.netlify.app/)
 
 [How to Install and Configure OpenAL Soft for Cytopia](How-to-Install-and-Configure-OpenAL-Soft-for-Cytopia)
 
