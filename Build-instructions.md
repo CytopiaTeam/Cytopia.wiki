@@ -31,6 +31,23 @@ Create a package (MSI, RPM, DEB, DMG, ZIP)
 
     cmake --build . --target package
 
+# Windows
+
+Create a dir, like C:\Cytopia. Open a visual Studio Command Prompt for your Visual Studio installation.
+
+```bash
+mkdir C:\Cytopia
+cd C:\Cytopia
+git clone https://github.com/CytopiaTeam/Cytopia.git
+git submodule update --init --recursive
+mkdir build
+cd build
+cmake -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=RelWithDebInfo ../
+```
+
+Now launch your .sln file or run `cmake --build .`
+
+
 # MacOS
 
 ### Prerequisites:
@@ -54,23 +71,35 @@ To install the prerequisites with brew, run following commands:
 
 Open a terminal and create a folder for Cytopia:
 
-    mkdir Cytopia
-    mkdir Cytopia
+```bash
+mkdir Cytopia
+```
 
-Checkout the git repository
+Checkout the git repository and the submodule (vcpkg)
 
-    https://github.com/CytopiaTeam/Cytopia.git
+```bash
+cd Cytopia
+git clone https://github.com/CytopiaTeam/Cytopia.git
+git submodule update --init --recursive
+mkdir Cytopia/build
+cd Cytopia/build
+```
 
 ### Build Instructions:
 
 Create a cmake project.
 
-    cd build
-    cmake -DCMAKE_BUILD_TYPE=Release ../Cytopia
+```bash
+mkdir Cytopia/build
+cd Cytopia/build
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo../Cytopia
+```
 
 Build
 
-    cmake --build .
+```
+cmake --build .
+```
 
 **Optional steps:**
 
