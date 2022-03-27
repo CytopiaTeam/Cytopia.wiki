@@ -38,11 +38,10 @@ Create a dir, like C:\Cytopia. Open a visual Studio Command Prompt for your Visu
 ```bash
 mkdir C:\Cytopia
 cd C:\Cytopia
-git clone https://github.com/CytopiaTeam/Cytopia.git
-git submodule update --init --recursive
+git clone https://github.com/CytopiaTeam/Cytopia.git .
 mkdir build
 cd build
-cmake -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=RelWithDebInfo ../
+cmake -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
 ```
 
 Now launch your .sln file or run `cmake --build .`
@@ -63,26 +62,16 @@ Install brew first:
 
 To install the prerequisites with brew, run following commands:
 
-    brew install git
-    brew install cmake
-    brew install conan
+    brew install git cmake conan
 
 ### Clone the repository
 
-Open a terminal and create a folder for Cytopia:
-
-```bash
-mkdir Cytopia
-```
-
-Checkout the git repository and the submodule (vcpkg)
+Checkout the git repository
 
 ```bash
 cd Cytopia
 git clone https://github.com/CytopiaTeam/Cytopia.git
-git submodule update --init --recursive
-mkdir Cytopia/build
-cd Cytopia/build
+cd Cytopia
 ```
 
 ### Build Instructions:
@@ -90,9 +79,9 @@ cd Cytopia/build
 Create a cmake project.
 
 ```bash
-mkdir Cytopia/build
-cd Cytopia/build
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo../Cytopia
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
 ```
 
 Build
